@@ -5,8 +5,8 @@
 *Indie Developer & Founder of the [DUSHESS-DEV](https://dushess-dev.ru) Ecosystem*
 
 [![Website](https://shields.io)](https://dushess-dev.ru)
-[![Telegram](https://shields.io)](https://t.me)
-[![VK](https://shields.io)](https://vk.ru)
+[![Telegram](https://shields.io)](https://t.me/dushess_andrey)
+[![VK](https://shields.io)](https://vk.ru/dushess_andrey)
 
 </div>
 
