@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="DUSHESS-DEV · Андрей / Andrey · Indie developer" />
+<img src="./assets/profile-banner.svg" width="100%" alt="Андрей / Andrey, разработчик экосистемы DUSHESS-DEV / developer of the DUSHESS-DEV ecosystem" />
 
 [**RU**](#ru) &nbsp;·&nbsp; [**EN**](#en)
 
@@ -16,9 +16,10 @@
 
 Привет, я **Андрей**, независимый разработчик из Новосибирска. Я создаю **DUSHESS-DEV** — экосистему проектов для Windows и работы с ИИ.
 
-### DUSHESS-AI Studio
+### Что я разработал
 
-**DUSHESS-AI Studio** — один из проектов экосистемы: приложение для Windows с локальным веб-интерфейсом. В одном окне можно общаться с ИИ, подключать поддерживаемые модели и API, готовить датасеты и запускать обучение собственной модели DUSHESS-AI.
+- **Сайт DUSHESS-DEV** — витрина экосистемы: каталог программ, блог и инструкции.
+- **DUSHESS-AI Studio** — один из проектов экосистемы. Это приложение для Windows с локальным веб-интерфейсом для общения с ИИ, работы с датасетами и обучения собственной модели DUSHESS-AI. В Studio можно использовать поддерживаемую локальную модель или подключить модель через API.
 
 | Что открыть | Зачем |
 | :--- | :--- |
@@ -26,7 +27,7 @@
 | [DUSHESS-AI Studio](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio) | Исходники, документация и задачи проекта |
 | [Скачать ZIP для Windows x64](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/releases/download/v1.0.0-beta/DUSHESS-AI-Studio-1.0.0-beta-DUSHESS-DEV.zip) | Бета-сборка; для запуска нужен Python 3.14 |
 
-Я разработал сайт экосистемы, Studio и собственную модель DUSHESS-AI. Qwen и другие сторонние компоненты сохраняют своё авторство и лицензии.
+Qwen и другие сторонние компоненты сохраняют своё авторство и лицензии.
 
 [Telegram](https://t.me/dushess_andrey) · [ВКонтакте](https://vk.ru/dushess_andrey) · [Сообщить об ошибке](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/issues)
 
@@ -38,9 +39,10 @@
 
 Hi, I'm **Andrey**, an indie developer from Novosibirsk. I'm building **DUSHESS-DEV**, an ecosystem of projects for Windows and AI.
 
-### DUSHESS-AI Studio
+### What I built
 
-**DUSHESS-AI Studio** is one project within the ecosystem: a Windows app with a local web interface. You can chat with AI, connect supported models and APIs, prepare datasets, and start training the project's own DUSHESS-AI model.
+- **DUSHESS-DEV website** — the public home of the ecosystem, with a software catalog, blog, and setup guides.
+- **DUSHESS-AI Studio** — one project within the ecosystem. It is a Windows app with a local web interface for AI chat, working with datasets, and training the DUSHESS-AI model. Studio can use a supported local model or connect to a model through an API.
 
 | Explore | What you'll find |
 | :--- | :--- |
@@ -48,6 +50,6 @@ Hi, I'm **Andrey**, an indie developer from Novosibirsk. I'm building **DUSHESS-
 | [DUSHESS-AI Studio](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio) | Source code, documentation, and project issues |
 | [Download the Windows x64 ZIP](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/releases/download/v1.0.0-beta/DUSHESS-AI-Studio-1.0.0-beta-DUSHESS-DEV.zip) | A beta build that requires Python 3.14 |
 
-I developed the ecosystem's website, Studio, and the DUSHESS-AI model. Qwen and other third-party components keep their own attribution and licenses.
+Qwen and other third-party components retain their own attribution and licenses.
 
 [Telegram](https://t.me/dushess_andrey) · [VK](https://vk.ru/dushess_andrey) · [Report an issue](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/issues)
