@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" width="100%" alt="DUSHESS-DEV · Андрей / Andrey · Indie developer" />
 
-[**Русский**](#русский) &nbsp;·&nbsp; [**English**](#english)
+[**:ru: RU**](#ru) &nbsp;·&nbsp; [**:gb: EN**](#en)
 
 [Сайт / Website](https://dushess-dev.vercel.app/) &nbsp;·&nbsp; [GitHub Studio](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio) &nbsp;·&nbsp; [Windows beta](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/releases/tag/v1.0.0-beta)
 
@@ -10,7 +10,9 @@
 
 ---
 
-## Русский
+<a name="ru"></a>
+
+## :ru: RU
 
 Привет, я **Андрей**, независимый разработчик из Новосибирска. Под именем **DUSHESS-DEV** я делаю инструменты для Windows и развиваю собственную студию для работы с ИИ. Мне нравится доводить проекты до момента, когда ими можно пользоваться: скачать сборку, запустить её и разобраться без автора рядом.
 
@@ -34,7 +36,9 @@
 
 ---
 
-## English
+<a name="en"></a>
+
+## :gb: EN
 
 Hi, I'm **Andrey**, an indie developer from Novosibirsk. I build Windows tools and an AI studio under the **DUSHESS-DEV** name. The part I enjoy most is getting a project to the point where someone can download it, run it, and figure it out without me standing next to them.
 
