@@ -2,7 +2,7 @@
 
 <img src="./assets/profile-banner.svg" width="100%" alt="DUSHESS-DEV · Андрей / Andrey · Indie developer" />
 
-[**<img src="./assets/flag-ru.svg" width="22" height="15" alt="" /> RU**](#ru) &nbsp;·&nbsp; [**<img src="./assets/flag-gb.svg" width="22" height="15" alt="" /> EN**](#en)
+[**RU**](#ru) &nbsp;·&nbsp; [**EN**](#en)
 
 [Сайт / Website](https://dushess-dev.vercel.app/) &nbsp;·&nbsp; [GitHub Studio](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio) &nbsp;·&nbsp; [Windows beta](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/releases/tag/v1.0.0-beta)
 
