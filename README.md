@@ -1,54 +1,29 @@
-<div align="center">
+# DUSHESS-DEV
 
-# 👋 Welcome to DUSHESS-DEVELOPER
-### **DUSHESS | Андрей (Никифоров Андрей Андреевич)**
-*Indie Developer & Founder of the [DUSHESS-DEV](https://dushess-dev.ru) Ecosystem*
+Привет, я Андрей, разработчик **DUSHESS-DEV**. Делаю инструменты для Windows и развиваю собственную студию для работы с ИИ.
 
-[![Website](https://shields.io)](https://dushess-dev.ru)
-[![Telegram](https://shields.io)](https://t.me/dushess_andrey)
-[![VK](https://shields.io)](https://vk.ru/dushess_andrey)
+[Сайт и каталог](https://dushess-dev.vercel.app/) · [DUSHESS-AI Studio](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio) · [Релизы](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/releases)
 
-</div>
+## Главный проект: DUSHESS-AI Studio
 
----
+Приложение для Windows с локальным веб-интерфейсом. В нём можно общаться с ИИ, подключать поддерживаемые модели и API, готовить датасеты и запускать обучение собственной модели DUSHESS-AI.
 
-### 🇷🇺 О проекте DUSHESS-DEV
+- **[Скачать для Windows x64](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/releases/download/v1.0.0-beta/DUSHESS-AI-Studio-1.0.0-beta-DUSHESS-DEV.zip)** — версия `1.0.0-beta`; для запуска нужен Python 3.14.
+- [Руководство](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/blob/main/docs/guide.md) · [Сообщить об ошибке](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio/issues).
 
-**DUSHESS-DEV** — это личная платформа и репозиторий безопасного программного обеспечения. Здесь собраны программы, скрипты, утилиты и файлы от автора проекта и проверенных сторонних разработчиков.
+DUSHESS-DEV — автор сайта, Studio и собственной модели DUSHESS-AI. Qwen и другие сторонние компоненты сохраняют своё авторство и лицензии.
 
-* 🛡️ **Строгая ручная проверка:** Каждый файл, скрипт и сборка проходят личное тестирование перед публикацией.
-* 💻 **Безопасность ПК и ОС:** Весь софт гарантированно безопасен для установки и не содержит вредоносного ПО или скрытых угроз.
-* 🚀 **Единая экосистема:** Удобная связка сервисов, облачного хранилища и единого аккаунта для пользователей и разработчиков.
+## Что дальше
 
----
+Сейчас развиваю Studio и каталог программ. В планах — инструменты для разработчиков, единый аккаунт и API-шлюз. Актуальные сборки публикую в Releases и на сайте, где можно сверить контрольную сумму ZIP.
+
+## Связаться
+
+[Telegram](https://t.me/dushess_andrey) · [ВКонтакте](https://vk.ru/dushess_andrey)
 
 <details>
-<summary><b>🌐 About DUSHESS-DEV (English) — Click to expand</b></summary>
-<br>
+<summary>About in English</summary>
 
-**DUSHESS-DEV** is a personal platform and secure repository of verified software, scripts, utilities, and applications created by me and trusted third-party developers. 
-
-* 🛡️ **Zero Malware Policy:** Every single file, script, and build undergoes strict manual verification before release.
-* 💻 **PC Safety First:** All software on the platform is guaranteed to be safe for your Windows/OS environment without hidden threats.
-* 🚀 **Unified Ecosystem:** Seamless integration of tools, cloud storage, and developer APIs under a single account.
+I'm Andrey, the developer behind DUSHESS-DEV. My main project is **DUSHESS-AI Studio**, a Windows app with a local web interface for AI chat, working with datasets and training the project's own model. See the [Studio repository](https://github.com/DUSHESS-DEVELOPERS/DUSHESS-AI-Studio) or [download the beta](https://dushess-dev.vercel.app/download).
 
 </details>
-
-<!-- ---
-
-### 🏗️ Ecosystem Architecture / Архитектура экосистемы
-
-| Service / Сервис | Domain / Адрес | Purpose / Назначение |
-| :--- | :--- | :--- |
-| **Main Portal** | [dushess-dev.ru](https://dushess-dev.ru) | Главный портал и витрина обновлений |
-| **Projects** | [projects.dushess-dev.ru](https://dushess-dev.ru) | Каталог проверенных программ и скриптов |
-| **Cloud** | [cloud.dushess-dev.ru](https://dushess-dev.ru) | Защищенное облачное хранилище файлов |
-| **DUSHESS ID** | [id.dushess-dev.ru](https://dushess-dev.ru) | Единый аккаунт и инструменты разработчика |
-| **API** | [api.dushess-dev.ru](https://dushess-dev.ru) | Программный шлюз и документация |
-| **Blog** | [blog.dushess-dev.ru](https://dushess-dev.ru) | Статьи, обзоры и новости разработки |
--->
----
-
-<div align="center">
-  <sub>📍 Based in Novosibirsk, Russia • © 2026 DUSHESS-DEVELOPER / Никифоров А.А.</sub>
-</div>
